@@ -1,0 +1,38 @@
+# MDtoAll
+
+> 基于 Quarkdown 的 Markdown 多格式转换：一份源文件生成文档、分页书籍/论文和幻灯片｜Markdown to docs, paged docs & slides
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/MDtoAll
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+MDtoAll 是一个基于 Quarkdownhttps://github.com/iamgio/quarkdown 的 Markdown 增强转换系统。它让你用一份 Markdown 源文件，轻松生成多种专业格式的文档。
+一次编写，随处发布 —— 从笔记到论文，从演示文稿到技术文档，一个工具搞定。
+
+## 内容目录
+
+- 中文
+- 功能展示
+- English
+- Feature Showcase
+- 作者 / About the author
+
+## 关键事实
+
+- 名称：MDtoAll
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/MDtoAll
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/MDtoAll/blob/main/llms.txt)
